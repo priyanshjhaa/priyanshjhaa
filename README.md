@@ -72,8 +72,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-iso-dark.svg" />
-  <img width="100%" src="./assets/stack-iso-light.svg" alt="Figure 05: exploded view of six tool groups; bar height is how many systems use each tool" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-grid-dark.svg" />
+  <img width="100%" src="./assets/stack-grid-light.svg" alt="Figure 05: dependency grid of every tool against the systems it shipped in" />
 </picture>
 
 <br>

@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="566" viewBox="0 0 1000 566" role="img" aria-labelledby="t d"><title id="t">Stack — every tool traced to the systems it shipped in</title><desc id="d">Figure 05, a dependency matrix of tools by system. Next.js: Sprout, Atlas, CodeMap, Execute, Axiom. React: Sprout, Axiom, Cinematch. TanStack Query: Sprout. TypeScript: Sprout, Execute. Go: Sprout. Node.js: Atlas, CodeMap. PostgreSQL: Sprout, Atlas, CodeMap. Drizzle: Sprout, Execute. Prisma: Axiom. Supabase: Execute, Axiom. Firebase: Cinematch. Redis: Atlas, CodeMap. Docker: Sprout. Better Auth: Atlas. LLMs: Atlas, CodeMap, Execute. GitHub App: Atlas. Notion API: Atlas. Resend: Execute. Media APIs: Cinematch.</desc>
+<style>
+  .caret { animation: caret 1.1s steps(1) infinite; }
+  @keyframes caret { 50% { opacity: 0; } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  .march { stroke-dasharray: 3 4; animation: march 1.4s linear infinite; }
+  @keyframes march { to { stroke-dashoffset: -14; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#6b6b6b"/></marker><marker id="arrA" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#3ecf8e"/></marker></defs><rect x=".5" y=".5" width="999" height="565" rx="10" fill="#0a0a0a" stroke="#2e2e2e"/><rect x="1" y="1" width="998" height="564" rx="10" fill="url(#g)"/><path d="M9 14H19M14 9V19" stroke="#6b6b6b" stroke-width="1"/><path d="M981 14H991M986 9V19" stroke="#6b6b6b" stroke-width="1"/><path d="M9 552H19M14 547V557" stroke="#6b6b6b" stroke-width="1"/><path d="M981 552H991M986 547V557" stroke="#6b6b6b" stroke-width="1"/>
+<text x="48" y="42" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#a1a1a1">FIG. 05</text>
+<text x="104" y="42" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">STACK / DEPENDENCY MATRIX</text>
+<path d="M48 62H952" stroke="#232323"/>
+<text x="47" y="100" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="650" letter-spacing="-1" fill="#ededed">Stack</text>
+<text x="48" y="124" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#a1a1a1">No logo wall. A tool is listed only once it has shipped; each mark is a system that uses it.</text>
+<text transform="translate(220 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Sprout</text>
+<text transform="translate(260 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Atlas</text>
+<text transform="translate(300 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">CodeMap</text>
+<text transform="translate(340 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Execute</text>
+<text transform="translate(380 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Axiom</text>
+<text transform="translate(420 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Cinematch</text>
+<text x="48" y="234" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">INTERFACE</text>
+<text x="48" y="326" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">LANGUAGE</text>
+<text x="48" y="418" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">DATA</text>
+<rect x="198" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.157;0.167;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="238" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.167;0.177;0.323;0.333;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="278" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.343;0.490;0.500;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="318" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.510;0.657;0.667;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="358" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.667;0.677;0.823;0.833;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="398" y="218" width="36" height="320" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.833;0.843;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<path d="M48 261H470" stroke="#232323"/>
+<text x="48" y="254" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Next.js</text>
+<rect x="211.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="251.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="291.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="331.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="371.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="416.0" cy="250" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="254" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×5</text>
+<path d="M48 283H470" stroke="#232323"/>
+<text x="48" y="276" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">React</text>
+<rect x="211.0" y="267" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="256.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="336.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="371.0" y="267" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="411.0" y="267" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<text x="470" y="276" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×3</text>
+<path d="M48 305H470" stroke="#232323"/>
+<text x="48" y="298" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">TanStack Query</text>
+<rect x="211.0" y="289" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="256.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="336.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="376.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="298" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M48 353H470" stroke="#232323"/>
+<text x="48" y="346" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">TypeScript</text>
+<rect x="211.0" y="337" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="256.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="331.0" y="337" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="376.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="346" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×2</text>
+<path d="M48 375H470" stroke="#232323"/>
+<text x="48" y="368" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Go</text>
+<rect x="211.0" y="359" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="256.0" cy="364" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="364" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="336.0" cy="364" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="376.0" cy="364" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="364" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="368" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M48 397H470" stroke="#232323"/>
+<text x="48" y="390" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Node.js</text>
+<circle cx="216.0" cy="386" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="251.0" y="381" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="291.0" y="381" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="336.0" cy="386" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="376.0" cy="386" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="386" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="390" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×2</text>
+<path d="M48 445H470" stroke="#232323"/>
+<text x="48" y="438" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">PostgreSQL</text>
+<rect x="211.0" y="429" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="251.0" y="429" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="291.0" y="429" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="336.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="376.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="438" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×3</text>
+<path d="M48 467H470" stroke="#232323"/>
+<text x="48" y="460" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Drizzle</text>
+<rect x="211.0" y="451" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="256.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="331.0" y="451" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="376.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="416.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="460" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×2</text>
+<path d="M48 489H470" stroke="#232323"/>
+<text x="48" y="482" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Prisma</text>
+<circle cx="216.0" cy="478" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="256.0" cy="478" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="478" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="336.0" cy="478" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="371.0" y="473" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="416.0" cy="478" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="482" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M48 511H470" stroke="#232323"/>
+<text x="48" y="504" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Supabase</text>
+<circle cx="216.0" cy="500" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="256.0" cy="500" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="500" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="331.0" y="495" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="371.0" y="495" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="416.0" cy="500" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="470" y="504" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×2</text>
+<path d="M48 533H470" stroke="#232323"/>
+<text x="48" y="526" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Firebase</text>
+<circle cx="216.0" cy="522" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="256.0" cy="522" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="296.0" cy="522" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="336.0" cy="522" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="376.0" cy="522" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="411.0" y="517" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<text x="470" y="526" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<text transform="translate(700 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Sprout</text>
+<text transform="translate(740 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Atlas</text>
+<text transform="translate(780 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">CodeMap</text>
+<text transform="translate(820 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Execute</text>
+<text transform="translate(860 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Axiom</text>
+<text transform="translate(900 210) rotate(-38)" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#a1a1a1">Cinematch</text>
+<text x="528" y="234" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">INFRA</text>
+<text x="528" y="326" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">AI</text>
+<text x="528" y="374" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="500" letter-spacing="1.4" fill="#3ecf8e">INTEGRATIONS</text>
+<rect x="678" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.010;0.157;0.167;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="718" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.167;0.177;0.323;0.333;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="758" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.343;0.490;0.500;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="798" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.510;0.657;0.667;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="838" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.667;0.677;0.823;0.833;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<rect x="878" y="218" width="36" height="254" rx="4" fill="#3ecf8e1f" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.833;0.843;0.990;1.000;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<path d="M528 261H950" stroke="#232323"/>
+<text x="528" y="254" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Redis</text>
+<circle cx="696.0" cy="250" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="731.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="771.0" y="245" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="816.0" cy="250" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="250" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="250" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="254" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×2</text>
+<path d="M528 283H950" stroke="#232323"/>
+<text x="528" y="276" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Docker</text>
+<rect x="691.0" y="267" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="736.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="776.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="816.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="272" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="276" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M528 305H950" stroke="#232323"/>
+<text x="528" y="298" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Better Auth</text>
+<circle cx="696.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="731.0" y="289" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="776.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="816.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="294" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="298" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M528 353H950" stroke="#232323"/>
+<text x="528" y="346" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">LLMs</text>
+<circle cx="696.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="731.0" y="337" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="771.0" y="337" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<rect x="811.0" y="337" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="856.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="342" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="346" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×3</text>
+<path d="M528 401H950" stroke="#232323"/>
+<text x="528" y="394" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">GitHub App</text>
+<circle cx="696.0" cy="390" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="731.0" y="385" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="776.0" cy="390" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="816.0" cy="390" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="390" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="390" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="394" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M528 423H950" stroke="#232323"/>
+<text x="528" y="416" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Notion API</text>
+<circle cx="696.0" cy="412" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="731.0" y="407" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="776.0" cy="412" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="816.0" cy="412" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="412" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="412" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="416" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M528 445H950" stroke="#232323"/>
+<text x="528" y="438" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Resend</text>
+<circle cx="696.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="736.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="776.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="811.0" y="429" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<circle cx="856.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="896.0" cy="434" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<text x="950" y="438" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<path d="M528 467H950" stroke="#232323"/>
+<text x="528" y="460" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#ededed">Media APIs</text>
+<circle cx="696.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="736.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="776.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="816.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<circle cx="856.0" cy="456" r="1.3" fill="#6b6b6b" opacity=".6"/>
+<rect x="891.0" y="451" width="10" height="10" rx="2" fill="#3ecf8e"/>
+<text x="950" y="460" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">×1</text>
+<text x="528" y="500" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#a1a1a1">19 tools · 6 systems · 0 logos</text>
+<text x="528" y="520" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="500" letter-spacing="1.2" fill="#6b6b6b">■ used   · not used</text>
+</svg>
