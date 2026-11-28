@@ -29,9 +29,9 @@ ai_actions     : propose → approve    # humans hold the button
 
 <br>
 
-## Enter a system. Follow the decisions.
+## `systems:`
 
-> Every claim needs a citation — in products and in profiles. So instead of a logo wall, here is each system I built, the decision that shaped it, and how far along it really is.
+> Skip the wall of logos. Here is each system I built, the decision that shaped it, and how far along it really is.
 
 <a href="https://priyanshhjha.me/systems/sprout/"><img width="100%" src="./assets/system-sprout.svg" alt="Sprout system card" /></a>
 <p align="center"><a href="https://priyanshhjha.me/systems/sprout/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Sprout"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Sprout"><code>request a walkthrough</code></a></p>
@@ -58,17 +58,11 @@ ai_actions     : propose → approve    # humans hold the button
 
 <br>
 
-## The stack, with receipts
-
-No logo wall. A tool is listed only once it has shipped inside one of the systems above, and the map traces it there.
-
-<img width="100%" src="./assets/stack-map.svg" alt="stack.map: every tool traced to the projects it shipped in" />
+<img width="100%" src="./assets/stack-map.svg" alt="stack: traced, not listed. Every tool linked to the systems it shipped in" />
 
 <br>
 
-## The work leaves a signal
-
-<img width="100%" src="./assets/shipping-trail.svg" alt="Shipping trail from March to September 2026" />
+<img width="100%" src="./assets/shipping-trail.svg" alt="shipped: March to September 2026" />
 
 <table>
 <tr>
@@ -97,7 +91,7 @@ No logo wall. A tool is listed only once it has shipped inside one of the system
 
 <br>
 
-<a href="mailto:priyanshjhaa17@gmail.com"><img width="100%" src="./assets/footer.svg" alt="The next system starts with a conversation." /></a>
+<a href="mailto:priyanshjhaa17@gmail.com"><img width="100%" src="./assets/footer.svg" alt="let's build something real: you, email, next system" /></a>
 
 <div align="center">
 

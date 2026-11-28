@@ -1,137 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="t d"><title id="t">The next system starts with a conversation.</title><desc id="d">Closing panel: open to remote startup roles, based in India (IST), remote-first and async-friendly. A pixel avatar waves next to a terminal typing 'mail priyansh'.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="t d"><title id="t">let's build something real</title><desc id="d">YOU connects through EMAIL to the NEXT SYSTEM. Open to remote startup roles, India / IST, async-friendly.</desc>
 <style>
-  .wave { transform-box: fill-box; transform-origin: 50% 100%; animation: wave 3.2s ease-in-out infinite; }
-  @keyframes wave { 0%,55%,100% { transform: rotate(0); } 62% { transform: rotate(-22deg); } 70% { transform: rotate(14deg); } 78% { transform: rotate(-18deg); } 86% { transform: rotate(8deg); } }
-  .bob { animation: bob 3.2s ease-in-out infinite; }
-  @keyframes bob { 50% { transform: translateY(-3px); } }
-  .caret { animation: blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  .live { animation: pulse 2s ease-in-out infinite; }
-  @keyframes pulse { 50% { opacity: .25; } }
-  .sig { stroke-dasharray: 400; stroke-dashoffset: 400; animation: sig 8s cubic-bezier(.22,1,.36,1) infinite; }
-  @keyframes sig { 0%,10% { stroke-dashoffset: 400; } 40%,90% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -400; } }
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .sig { stroke-dashoffset: 0; } }
+  .flow { stroke-dasharray: 7 7; animation: flow 1.1s linear infinite; }
+  .flow.slow { animation-duration: 2.2s; }
+  @keyframes flow { to { stroke-dashoffset: -14; } }
+  .breathe { animation: breathe 3.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { opacity: .55; } }
+  .blink { animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <radialGradient id="glowAft"><stop offset="0" stop-color="#e08463" stop-opacity=".22"/><stop offset="1" stop-color="#e08463" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glowBft"><stop offset="0" stop-color="#8fc79c" stop-opacity=".12"/><stop offset="1" stop-color="#8fc79c" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glowCft"><stop offset="0" stop-color="#a99be0" stop-opacity=".12"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
-  <pattern id="dotsft" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ece8df" fill-opacity=".07"/></pattern>
-  <clipPath id="frameft"><rect x="1" y="1" width="998" height="298" rx="20"/></clipPath>
-  <filter id="grainft" x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
-    <feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 .55 0"/>
-  </filter></defs>
-<rect x="1" y="1" width="998" height="298" rx="20" fill="#131210"/>
-<g clip-path="url(#frameft)">
-<circle cx="850" cy="120" r="380" fill="url(#glowAft)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
-<circle cx="50" cy="300" r="300" fill="url(#glowCft)"><animateTransform attributeName="transform" type="translate" values="0 0;-50 -25;0 0" dur="21s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
-<circle cx="400" cy="0" r="260" fill="url(#glowBft)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="26s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
-<rect width="1000" height="300" fill="url(#dotsft)"/>
-<rect width="1000" height="300" filter="url(#grainft)" opacity=".06"/>
-</g>
-<text x="48" y="58" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#e08463">05 · FINAL CHECKPOINT</text>
-<text font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="46" letter-spacing="-.8" fill="#ece8df"><tspan x="45" y="114">The next system starts</tspan><tspan x="45" y="166">with a <tspan font-style="italic" fill="#e08463">conversation.</tspan></tspan></text>
-<path class="sig" d="M190 182 C 250 174, 330 190, 400 178 S 450 174, 470 177" fill="none" stroke="#e08463" stroke-width="2" stroke-linecap="round" opacity=".8"/>
-<rect x="48" y="206" width="440" height="40" rx="10" fill="#1b1a17" stroke="#ece8df1f"/>
-<text x="64" y="231" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#e08463">~ %</text>
-<clipPath id="ftc"><rect x="94" y="212" height="28" width="0"><animate attributeName="width" values="0;0;101;101;380;380;0" keyTimes="0;.08;.3;.42;.43;.95;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
-<text x="96" y="231" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#ece8df" clip-path="url(#ftc)" xml:space="preserve">mail priyansh  <tspan fill="#8fc79c">→ email is the fastest way in</tspan></text>
-<rect class="caret" x="96" y="222" width="8" height="15" fill="#e08463"><animate attributeName="x" values="98;98;199;199;441;441;98" keyTimes="0;.08;.3;.42;.43;.95;1" dur="7s" repeatCount="indefinite"/></rect>
-<ellipse cx="812" cy="210" rx="70" ry="10" fill="#e08463" opacity=".12"/>
-<g class="bob"><g transform="translate(770 70)" shape-rendering="crispEdges">
-<rect x="24" y="0" width="36" height="6" fill="#1f1a17"/>
-<rect x="12" y="6" width="60" height="6" fill="#1f1a17"/>
-<rect x="6" y="12" width="72" height="6" fill="#1f1a17"/>
-<rect x="6" y="18" width="12" height="6" fill="#1f1a17"/>
-<rect x="18" y="18" width="48" height="6" fill="#c68a62"/>
-<rect x="66" y="18" width="12" height="6" fill="#1f1a17"/>
-<rect x="6" y="24" width="6" height="6" fill="#1f1a17"/>
-<rect x="12" y="24" width="60" height="6" fill="#c68a62"/>
-<rect x="72" y="24" width="6" height="6" fill="#1f1a17"/>
-<rect x="6" y="30" width="6" height="6" fill="#c68a62"/>
-<rect x="12" y="30" width="24" height="6" fill="#141312"/>
-<rect x="36" y="30" width="12" height="6" fill="#c68a62"/>
-<rect x="48" y="30" width="24" height="6" fill="#141312"/>
-<rect x="72" y="30" width="6" height="6" fill="#c68a62"/>
-<rect x="6" y="36" width="6" height="6" fill="#c68a62"/>
-<rect x="12" y="36" width="6" height="6" fill="#141312"/>
-<rect x="18" y="36" width="12" height="6" fill="#a96f4c"/>
-<rect x="30" y="36" width="6" height="6" fill="#141312"/>
-<rect x="36" y="36" width="12" height="6" fill="#c68a62"/>
-<rect x="48" y="36" width="6" height="6" fill="#141312"/>
-<rect x="54" y="36" width="12" height="6" fill="#a96f4c"/>
-<rect x="66" y="36" width="6" height="6" fill="#141312"/>
-<rect x="72" y="36" width="6" height="6" fill="#c68a62"/>
-<rect x="6" y="42" width="6" height="6" fill="#c68a62"/>
-<rect x="12" y="42" width="24" height="6" fill="#141312"/>
-<rect x="36" y="42" width="12" height="6" fill="#c68a62"/>
-<rect x="48" y="42" width="24" height="6" fill="#141312"/>
-<rect x="72" y="42" width="6" height="6" fill="#c68a62"/>
-<rect x="6" y="48" width="6" height="6" fill="#a96f4c"/>
-<rect x="12" y="48" width="60" height="6" fill="#c68a62"/>
-<rect x="72" y="48" width="6" height="6" fill="#a96f4c"/>
-<rect x="6" y="54" width="6" height="6" fill="#a96f4c"/>
-<rect x="12" y="54" width="12" height="6" fill="#2d2420"/>
-<rect x="24" y="54" width="36" height="6" fill="#c68a62"/>
-<rect x="60" y="54" width="12" height="6" fill="#2d2420"/>
-<rect x="72" y="54" width="6" height="6" fill="#a96f4c"/>
-<rect x="12" y="60" width="60" height="6" fill="#2d2420"/>
-<rect x="18" y="66" width="48" height="6" fill="#2d2420"/>
-<rect x="24" y="72" width="12" height="6" fill="#6d8db1"/>
-<rect x="36" y="72" width="12" height="6" fill="#f2eee6"/>
-<rect x="48" y="72" width="12" height="6" fill="#6d8db1"/>
-<rect x="12" y="78" width="12" height="6" fill="#6d8db1"/>
-<rect x="24" y="78" width="6" height="6" fill="#4f6f94"/>
-<rect x="30" y="78" width="6" height="6" fill="#f2eee6"/>
-<rect x="36" y="78" width="12" height="6" fill="#1b1b1d"/>
-<rect x="48" y="78" width="6" height="6" fill="#f2eee6"/>
-<rect x="54" y="78" width="6" height="6" fill="#4f6f94"/>
-<rect x="60" y="78" width="12" height="6" fill="#6d8db1"/>
-<rect x="6" y="84" width="18" height="6" fill="#6d8db1"/>
-<rect x="24" y="84" width="6" height="6" fill="#4f6f94"/>
-<rect x="30" y="84" width="6" height="6" fill="#f2eee6"/>
-<rect x="36" y="84" width="12" height="6" fill="#1b1b1d"/>
-<rect x="48" y="84" width="6" height="6" fill="#f2eee6"/>
-<rect x="54" y="84" width="6" height="6" fill="#4f6f94"/>
-<rect x="60" y="84" width="18" height="6" fill="#6d8db1"/>
-<rect x="6" y="90" width="18" height="6" fill="#6d8db1"/>
-<rect x="24" y="90" width="6" height="6" fill="#4f6f94"/>
-<rect x="30" y="90" width="6" height="6" fill="#f2eee6"/>
-<rect x="36" y="90" width="12" height="6" fill="#1b1b1d"/>
-<rect x="48" y="90" width="6" height="6" fill="#f2eee6"/>
-<rect x="54" y="90" width="6" height="6" fill="#4f6f94"/>
-<rect x="60" y="90" width="18" height="6" fill="#6d8db1"/>
-<rect x="6" y="96" width="6" height="6" fill="#c68a62"/>
-<rect x="12" y="96" width="12" height="6" fill="#6d8db1"/>
-<rect x="24" y="96" width="6" height="6" fill="#4f6f94"/>
-<rect x="30" y="96" width="6" height="6" fill="#f2eee6"/>
-<rect x="36" y="96" width="12" height="6" fill="#1b1b1d"/>
-<rect x="48" y="96" width="6" height="6" fill="#f2eee6"/>
-<rect x="54" y="96" width="6" height="6" fill="#4f6f94"/>
-<rect x="60" y="96" width="12" height="6" fill="#6d8db1"/>
-<rect x="72" y="96" width="6" height="6" fill="#c68a62"/>
-<rect x="18" y="102" width="48" height="6" fill="#6d8db1"/>
-<rect x="18" y="108" width="48" height="6" fill="#2a2f3b"/>
-<rect x="24" y="114" width="36" height="6" fill="#2a2f3b"/>
-<rect x="24" y="120" width="36" height="6" fill="#2a2f3b"/>
-<rect x="18" y="126" width="48" height="6" fill="#141312"/>
-<g opacity="0">
-<rect x="12" y="36" width="12" height="6" fill="#c68a62"/>
-<rect x="12" y="39.6" width="12" height="2.1" fill="#141312"/>
-<rect x="48" y="36" width="12" height="6" fill="#c68a62"/>
-<rect x="48" y="39.6" width="12" height="2.1" fill="#141312"/>
-<animate attributeName="opacity" values="0;0;1;0;0;1;0;0" keyTimes="0;.62;.64;.66;.9;.92;.94;1" dur="6s" repeatCount="indefinite"/></g>
-</g>
-<g class="wave" shape-rendering="crispEdges"><rect x="848" y="124" width="6" height="24" fill="#6d8db1"/><rect x="848" y="112" width="12" height="12" fill="#c68a62"/><rect x="860" y="106" width="6" height="6" fill="#c68a62"/></g></g>
-<g>
-  <rect x="868" y="44" width="104" height="30" rx="9" fill="#1b1a17" stroke="#ece8df38"/>
-  <path d="M884 74 l-8 10 l16 -10" fill="#1b1a17" stroke="#ece8df38"/>
-  <rect x="877" y="71" width="20" height="4" fill="#1b1a17"/>
-  <text x="920" y="64" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#ece8df">say hi <tspan fill="#e08463">:)</tspan></text>
-</g>
-<circle cx="766" cy="242" r="3.5" fill="#8fc79c" class="live"/>
-<text x="776" y="246" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#b6b0a5">open to remote startup roles</text>
-<text x="776" y="264" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">india · ist · async-friendly</text>
-<rect x="1" y="1" width="998" height="298" rx="20" fill="none" stroke="#ece8df38"/>
+  <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="b1"/>
+    <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b2"/>
+    <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <radialGradient id="spot" cx=".5" cy=".55" r=".6">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".07"/>
+    <stop offset=".55" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="998" height="318" rx="22"/></clipPath>
+</defs>
+<rect x="1" y="1" width="998" height="318" rx="22" fill="#000000"/><g clip-path="url(#frame)"><ellipse cx="500" cy="208" rx="550" ry="240" fill="url(#spot)"/></g>
+<text x="48" y="92" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" letter-spacing="-1.5"><tspan font-size="60" fill="#f5f5f5">let's build</tspan><tspan font-size="26" fill="#8b8b8b" dx="12" letter-spacing="-.4">something real:</tspan></text>
+<path d="M281 200 L399 200" fill="none" stroke="#f5f5f5" stroke-opacity="0.7" stroke-width="2" class="flow"/>
+<path d="M601 200 L689 200" fill="none" stroke="#f5f5f5" stroke-opacity="0.7" stroke-width="2" class="flow"/>
+<text x="500.0" y="164.0" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="10" letter-spacing="3.2" fill="#8b8b8b">THE FASTEST WAY IN</text>
+<circle cx="281" cy="200" r="4.5" fill="#f5f5f5" filter="url(#soft)"><animate attributeName="cx" values="281;405;405;689;689" keyTimes="0;.25;.4;.65;1" dur="5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1;1;0;0" keyTimes="0;.25;.26;.39;.4;.65;.66;1" dur="5.0s" repeatCount="indefinite"/></circle>
+<rect x="125.0" y="182.0" width="150.0" height="36" rx="18.0" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)"/><text x="200.0" y="204.7" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#f5f5f5">YOU</text>
+<rect x="405.0" y="182.0" width="190.0" height="36" rx="18.0" fill="#000000" stroke="#39d353" stroke-width="2.4" filter="url(#glow)"/><text x="500.0" y="204.7" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#39d353">EMAIL</text>
+<rect x="695.0" y="182.0" width="210.0" height="36" rx="18.0" fill="#000000" stroke="#8b8b8b" stroke-width="2.4" stroke-dasharray="5 4"/><text x="800.0" y="204.7" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#8b8b8b">NEXT SYSTEM</text>
+<rect x="695.0" y="182" width="210.0" height="36" rx="18" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.65;.67;.95;1" dur="5.0s" repeatCount="indefinite"/></rect>
+<text x="800" y="204.7" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="13" letter-spacing="3" fill="#f5f5f5" opacity="0">NEXT SYSTEM<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.65;.67;.95;1" dur="5.0s" repeatCount="indefinite"/></text>
+<line x1="48" y1="258" x2="952" y2="258" stroke="#1f1f1f" stroke-dasharray="4 6"/>
+<circle cx="54" cy="288" r="4" fill="#39d353" class="blink"/>
+<text x="68.0" y="292.0" text-anchor="start" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="10" letter-spacing="3" fill="#39d353">OPEN TO REMOTE STARTUP ROLES</text>
+<text x="952.0" y="292.0" text-anchor="end" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="10" letter-spacing="3" fill="#555555">INDIA / IST  ·  ASYNC-FRIENDLY</text>
+<rect x="1" y="1" width="998" height="318" rx="22" fill="none" stroke="#262626"/>
 </svg>
