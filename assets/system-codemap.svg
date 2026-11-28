@@ -1,72 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d"><title id="t">CodeMap — Import repositories, visualise architecture, and query large codebases with grounded retrieval.</title><desc id="d">Key decision: Build a structured repository context layer before enabling search, so every answer stays grounded in the actual codebase. Pipeline: Repo Import → Context Index → Architecture Graph → Code Query.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d"><title id="t">codemap / repository intelligence:</title><desc id="d">Status: live. Pipeline: import (unfamiliar repo in) → index (structured + semantic) → graph (system relationships) → query (grounded answers). Key decision: Build a structured repository context layer before enabling search, so every answer stays grounded in the actual codebase.</desc>
 <style>
-  .pulse { animation: pulse 2s ease-in-out infinite; }
-  @keyframes pulse { 50% { opacity: .2; } }
-  .spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
-  @keyframes spin { to { transform: rotate(360deg); } }
+  .flow { stroke-dasharray: 7 7; animation: flow 1.1s linear infinite; }
+  .flow.slow { animation-duration: 2.2s; }
+  @keyframes flow { to { stroke-dashoffset: -14; } }
+  .breathe { animation: breathe 3.6s ease-in-out infinite; }
+  @keyframes breathe { 50% { opacity: .55; } }
+  .blink { animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
 <defs>
-  <radialGradient id="glowAcodemap"><stop offset="0" stop-color="#e08463" stop-opacity=".22"/><stop offset="1" stop-color="#e08463" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glowBcodemap"><stop offset="0" stop-color="#8fc79c" stop-opacity=".12"/><stop offset="1" stop-color="#8fc79c" stop-opacity="0"/></radialGradient>
-  <radialGradient id="glowCcodemap"><stop offset="0" stop-color="#a99be0" stop-opacity=".12"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
-  <pattern id="dotscodemap" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ece8df" fill-opacity=".07"/></pattern>
-  <clipPath id="framecodemap"><rect x="1" y="1" width="998" height="328" rx="20"/></clipPath>
-  <filter id="graincodemap" x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
-    <feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 .55 0"/>
+  <filter id="glow" x="-30%" y="-80%" width="160%" height="260%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="b1"/>
+    <feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b2"/>
+    <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <radialGradient id="tintcodemap"><stop offset="0" stop-color="#e2b35e" stop-opacity=".16"/><stop offset="1" stop-color="#e2b35e" stop-opacity="0"/></radialGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <radialGradient id="spot" cx=".5" cy=".55" r=".6">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".07"/>
+    <stop offset=".55" stop-color="#ffffff" stop-opacity=".02"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="frame"><rect x="1" y="1" width="998" height="358" rx="22"/></clipPath>
 </defs>
-<rect x="1" y="1" width="998" height="328" rx="20" fill="#131210"/>
-<g clip-path="url(#framecodemap)">
-<circle cx="50" cy="0" r="340" fill="url(#glowAcodemap)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
-<circle cx="850" cy="330" r="300" fill="url(#glowBcodemap)"><animateTransform attributeName="transform" type="translate" values="0 0;-50 -25;0 0" dur="21s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
-<rect width="1000" height="330" fill="url(#dotscodemap)"/>
-<rect width="1000" height="330" filter="url(#graincodemap)" opacity=".06"/>
-</g>
-<g clip-path="url(#framecodemap)"><circle cx="780" cy="160" r="300" fill="url(#tintcodemap)"/></g>
-<text x="44" y="50" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="1.8" fill="#8c867b"><tspan fill="#e08463">04</tspan>  /  REPOSITORY INTELLIGENCE</text>
-<rect x="312" y="34" width="59" height="22" rx="11" fill="#8fc79c" fill-opacity=".1" stroke="#8fc79c" stroke-opacity=".45"/>
-<circle cx="324" cy="45" r="3.2" fill="#8fc79c" class="pulse"/>
-<text x="333" y="49" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.2" fill="#8fc79c">LIVE</text>
-<text x="42" y="112" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="54" letter-spacing="-1" fill="#ece8df">CodeMap</text>
-<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#b6b0a5"><tspan x="44" y="144">Import repositories, visualise architecture, and query large</tspan><tspan x="44" y="165">codebases with grounded retrieval.</tspan></text>
-<line x1="44" y1="194" x2="64" y2="194" stroke="#e08463" stroke-width="1.5"/>
-<text x="72" y="198" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#e08463">KEY DECISION</text>
-<text font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-style="italic" font-size="17" fill="#ece8df"><tspan x="44" y="222">Build a structured repository context layer before enabling</tspan><tspan x="44" y="245">search, so every answer stays grounded in the actual codebase.</tspan></text>
-<text x="44" y="304" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">Next.js · Node.js · PostgreSQL · Redis · LLMs</text>
-<rect x="586" y="26" width="384" height="278" rx="14" fill="#0e0d0c" fill-opacity=".82" stroke="#ece8df38"/>
-<line x1="586" y1="60" x2="970" y2="60" stroke="#ece8df1f"/>
-<circle cx="604" cy="43" r="4" fill="#e0846399"/>
-<circle cx="618" cy="43" r="4" fill="#e2b35e88"/>
-<circle cx="632" cy="43" r="4" fill="#8fc79c88"/>
-<text x="796" y="47" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">code-map-web-sigma.vercel.app</text>
-<line x1="620" y1="90.0" x2="620" y2="252.0" stroke="#ece8df" stroke-opacity=".14" stroke-width="2"/>
-<line x1="620" y1="90.0" x2="620" y2="90.0" stroke="#e08463" stroke-width="2"><animate attributeName="y2" values="90.0;90.0;144.0;198.0;252.0;252.0;90.0;90.0" keyTimes="0.0000;0.0580;0.2464;0.4348;0.6232;0.9130;0.9330;1.0000" dur="6.90s" repeatCount="indefinite"/></line>
-<circle cx="620" cy="90.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.0580;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="90.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0580;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="90.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.0580;0.1380;1" dur="6.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.0580;0.1380;1" dur="6.90s" repeatCount="indefinite"/></circle>
-<text x="642" y="95.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Repo Import<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.0580;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></text>
-<text x="950" y="94.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">unfamiliar codebase in  <tspan fill="#8fc79c">✓</tspan></text>
-<circle cx="620" cy="144.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.2464;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="144.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2464;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="144.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.2464;0.3264;1" dur="6.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.2464;0.3264;1" dur="6.90s" repeatCount="indefinite"/></circle>
-<text x="642" y="149.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Context Index<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.2464;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></text>
-<text x="950" y="148.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">structured + semantic  <tspan fill="#8fc79c">✓</tspan></text>
-<circle cx="620" cy="198.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.4348;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="198.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.4348;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="198.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.4348;0.5148;1" dur="6.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.4348;0.5148;1" dur="6.90s" repeatCount="indefinite"/></circle>
-<text x="642" y="203.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Architecture Graph<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.4348;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></text>
-<text x="950" y="202.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">system relationships  <tspan fill="#8fc79c">✓</tspan></text>
-<circle cx="620" cy="252.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.6232;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="252.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.6232;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></circle>
-<circle cx="620" cy="252.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.6232;0.7032;1" dur="6.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.6232;0.7032;1" dur="6.90s" repeatCount="indefinite"/></circle>
-<text x="642" y="257.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Code Query<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.6232;0.9130;1" dur="6.90s" repeatCount="indefinite" calcMode="discrete"/></text>
-<text x="950" y="256.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">grounded answers  <tspan fill="#8fc79c">✓</tspan></text>
-<circle cx="620" cy="90.0" r="4.5" fill="#ece8df"><animate attributeName="cy" values="90.0;90.0;144.0;198.0;252.0;252.0;90.0;90.0" keyTimes="0.0000;0.0580;0.2464;0.4348;0.6232;0.9130;0.9330;1.0000" dur="6.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.9130;0.9230;.995;1" dur="6.90s" repeatCount="indefinite"/></circle>
-<line x1="602" y1="274" x2="954" y2="274" stroke="#ece8df1f"/>
-<circle cx="608" cy="290" r="3" fill="#8fc79c" class="pulse"/>
-<text x="618" y="294" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#b6b0a5">live · context before search</text>
-<rect x="1" y="1" width="998" height="328" rx="20" fill="none" stroke="#ece8df38"/>
+<rect x="1" y="1" width="998" height="358" rx="22" fill="#000000"/><g clip-path="url(#frame)"><ellipse cx="500" cy="162" rx="550" ry="270" fill="url(#spot)"/></g>
+<text x="48" y="84" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" letter-spacing="-1.5"><tspan font-size="56" fill="#f5f5f5">codemap</tspan><tspan font-size="25" fill="#8b8b8b" dx="10" letter-spacing="-.4">/ repository intelligence:</tspan></text>
+<rect x="873.4" y="49.0" width="85.6" height="30" rx="15.0" fill="#000000" stroke="#39d353" stroke-width="2.4" filter="url(#glow)"/><text x="916.2" y="67.6" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="10" letter-spacing="2.6" fill="#39d353">LIVE</text>
+<circle cx="884.4" cy="64" r="4" fill="#39d353" class="blink"/>
+<circle cx="141.5" cy="172" r="4.5" fill="#f5f5f5" filter="url(#soft)"><animate attributeName="cx" values="141.5;141.5;380.5;619.5;858.5;858.5;858.5" keyTimes="0.000;0.093;0.259;0.426;0.593;0.889;1.000" dur="5.40s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.093;0.889;0.909;1" dur="5.40s" repeatCount="indefinite"/></circle>
+<path d="M239.0 172 L283.0 172" fill="none" stroke="#f5f5f5" stroke-opacity="0.65" stroke-width="2" class="flow"/>
+<path d="M478.0 172 L522.0 172" fill="none" stroke="#f5f5f5" stroke-opacity="0.65" stroke-width="2" class="flow"/>
+<path d="M717.0 172 L761.0 172" fill="none" stroke="#f5f5f5" stroke-opacity="0.65" stroke-width="2" class="flow"/>
+<rect x="48.0" y="153.0" width="187.0" height="38" rx="19.0" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)"/><text x="141.5" y="176.0" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="11" letter-spacing="2.2" fill="#f5f5f5">IMPORT</text>
+<rect x="48.0" y="153" width="187.0" height="38" rx="19" fill="none" stroke="#39d353" stroke-width="2.6" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.093;0.108;0.889;0.929;1" dur="5.40s" repeatCount="indefinite"/></rect>
+<text x="141.5" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b8b8b">unfamiliar repo in<tspan fill="#39d353"></tspan></text>
+<rect x="287.0" y="153.0" width="187.0" height="38" rx="19.0" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)"/><text x="380.5" y="176.0" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="11" letter-spacing="2.2" fill="#f5f5f5">INDEX</text>
+<rect x="287.0" y="153" width="187.0" height="38" rx="19" fill="none" stroke="#39d353" stroke-width="2.6" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.259;0.274;0.889;0.929;1" dur="5.40s" repeatCount="indefinite"/></rect>
+<text x="380.5" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b8b8b">structured + semantic<tspan fill="#39d353"></tspan></text>
+<rect x="526.0" y="153.0" width="187.0" height="38" rx="19.0" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)"/><text x="619.5" y="176.0" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="11" letter-spacing="2.2" fill="#f5f5f5">GRAPH</text>
+<rect x="526.0" y="153" width="187.0" height="38" rx="19" fill="none" stroke="#39d353" stroke-width="2.6" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.426;0.441;0.889;0.929;1" dur="5.40s" repeatCount="indefinite"/></rect>
+<text x="619.5" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b8b8b">system relationships<tspan fill="#39d353"></tspan></text>
+<rect x="765.0" y="153.0" width="187.0" height="38" rx="19.0" fill="#000000" stroke="#f5f5f5" stroke-width="2.4" filter="url(#glow)"/><text x="858.5" y="176.0" text-anchor="middle" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="11" letter-spacing="2.2" fill="#f5f5f5">QUERY</text>
+<rect x="765.0" y="153" width="187.0" height="38" rx="19" fill="none" stroke="#39d353" stroke-width="2.6" filter="url(#glow)" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.593;0.608;0.889;0.929;1" dur="5.40s" repeatCount="indefinite"/></rect>
+<text x="858.5" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8b8b8b">grounded answers<tspan fill="#39d353"></tspan></text>
+<line x1="48" y1="246" x2="952" y2="246" stroke="#1f1f1f" stroke-dasharray="4 6"/>
+<text x="48.0" y="276.0" text-anchor="start" font-family="'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="900" font-size="10" letter-spacing="3" fill="#39d353">KEY DECISION</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#d9d9d9"><tspan x="190" y="276">Build a structured repository context layer before enabling search, so every answer stays grounded in</tspan><tspan x="190" y="299">the actual codebase.</tspan></text>
+<text x="48" y="334" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5f5f5f">next.js · node.js · postgresql · redis · llms</text>
+<rect x="1" y="1" width="998" height="358" rx="22" fill="none" stroke="#262626"/>
 </svg>
