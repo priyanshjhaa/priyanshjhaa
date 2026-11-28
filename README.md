@@ -79,8 +79,8 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/changelog-iso-dark.svg" />
-  <img width="100%" src="./assets/changelog-iso-light.svg" alt="Figure 06: exploded view of the changelog, March to September 2026, HEAD on top" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/changelog-graph-dark.svg" />
+  <img width="100%" src="./assets/changelog-graph-light.svg" alt="Figure 06: git branch graph of ten commits across four systems since March 2026; live systems are merged to main" />
 </picture>
 
 <table>
