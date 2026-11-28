@@ -36,10 +36,20 @@ ai_actions     : propose → approve    # humans hold the button
 
 > Skip the wall of logos. Here is each system I built, the decision that shaped it, and how far along it really is.
 
-<a href="https://priyanshhjha.me/systems/sprout/"><img width="100%" src="./assets/system-sprout.svg" alt="Sprout system card" /></a>
+<a href="https://priyanshhjha.me/systems/sprout/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-sprout-dark.svg" />
+  <img width="100%" src="./assets/system-sprout-light.svg" alt="Figure 01: Sprout control-plane architecture" />
+</picture>
+</a>
 <p align="center"><a href="https://priyanshhjha.me/systems/sprout/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Sprout"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Sprout"><code>request a walkthrough</code></a></p>
 
-<a href="https://priyanshhjha.me/systems/atlas/"><img width="100%" src="./assets/system-atlas.svg" alt="Atlas system card" /></a>
+<a href="https://priyanshhjha.me/systems/atlas/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-atlas-dark.svg" />
+  <img width="100%" src="./assets/system-atlas-light.svg" alt="Figure 02: Atlas evidence pipeline architecture" />
+</picture>
+</a>
 <p align="center"><a href="https://priyanshhjha.me/systems/atlas/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Atlas"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Atlas"><code>request a walkthrough</code></a></p>
 
 <a href="https://priyanshhjha.me/systems/execute/">
@@ -50,7 +60,12 @@ ai_actions     : propose → approve    # humans hold the button
 </a>
 <p align="center"><a href="https://priyanshhjha.me/systems/execute/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://execute-web-i7u4.vercel.app"><code>live ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Execute"><code>source</code></a></p>
 
-<a href="https://priyanshhjha.me/systems/codemap/"><img width="100%" src="./assets/system-codemap.svg" alt="CodeMap system card" /></a>
+<a href="https://priyanshhjha.me/systems/codemap/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-codemap-dark.svg" />
+  <img width="100%" src="./assets/system-codemap-light.svg" alt="Figure 04: CodeMap context layer architecture" />
+</picture>
+</a>
 <p align="center"><a href="https://priyanshhjha.me/systems/codemap/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://code-map-web-sigma.vercel.app"><code>live ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/CodeMap"><code>source</code></a></p>
 
 <details>
