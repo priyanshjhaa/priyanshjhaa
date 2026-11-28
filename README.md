@@ -97,12 +97,15 @@ No logo wall. A tool is listed only once it has shipped inside one of the system
 
 <br>
 
+<a href="mailto:priyanshjhaa17@gmail.com"><img width="100%" src="./assets/footer.svg" alt="The next system starts with a conversation." /></a>
+
 <div align="center">
 
-### Have a difficult product problem?
+<a href="mailto:priyanshjhaa17@gmail.com"><code>~ % mail priyansh</code></a>&nbsp;&nbsp;
+<a href="https://priyanshhjha.me"><code>portfolio ↗</code></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/priyansh-jha-489966284"><code>linkedin</code></a>&nbsp;&nbsp;
+<a href="https://x.com/PriyaanshhJhaa"><code>x</code></a>
 
-I work best with small teams building technically ambitious products, where ownership matters more than job boundaries.
-
-<a href="mailto:priyanshjhaa17@gmail.com"><code>~ % mail priyansh</code></a>
+<sub><samp>make it clear · make it work · make it matter</samp></sub>
 
 </div>
