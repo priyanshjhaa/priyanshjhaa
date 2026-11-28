@@ -82,15 +82,15 @@ ai_actions     : propose → approve    # humans hold the button
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img width="100%" src="./assets/stack-light.svg" alt="Figure 05: dependency matrix of tools by system" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-iso-dark.svg" />
+  <img width="100%" src="./assets/stack-iso-light.svg" alt="Figure 05: exploded view of six tool groups; bar height is how many systems use each tool" />
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/changelog-dark.svg" />
-  <img width="100%" src="./assets/changelog-light.svg" alt="Figure 06: changelog, March to September 2026" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/changelog-iso-dark.svg" />
+  <img width="100%" src="./assets/changelog-iso-light.svg" alt="Figure 06: exploded view of the changelog, March to September 2026, HEAD on top" />
 </picture>
 
 <table>
