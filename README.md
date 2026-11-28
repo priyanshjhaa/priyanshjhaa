@@ -42,73 +42,30 @@ I am a full-stack product engineer who moves comfortably between **what should w
 
 ---
 
-## SHIPPING LOG
+## Enter a system. Follow the decisions.
 
-### `ATLAS` / Engineering intelligence
+> Every claim needs a citation — in products and in profiles. So instead of a logo wall, here is each system I built, the decision that shaped it, and how far along it really is.
 
-**Know what a software change affects before it ships.** Atlas connects code structure, architecture, history, and technical knowledge to create evidence-backed impact reports and explorable system views.
+<a href="https://priyanshhjha.me/systems/sprout/"><img width="100%" src="./assets/system-sprout.svg" alt="Sprout system card" /></a>
+<p align="center"><a href="https://priyanshhjha.me/systems/sprout/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Sprout"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Sprout"><code>request a walkthrough</code></a></p>
 
-![Product direction](https://img.shields.io/badge/OWNED-PRODUCT_DIRECTION-0F766E?style=flat-square)
-![Architecture](https://img.shields.io/badge/OWNED-WORKSPACE_ARCHITECTURE-4338CA?style=flat-square)
-![Quality](https://img.shields.io/badge/OWNED-AUTH_%2B_QUALITY-B45369?style=flat-square)
-[![Source](https://img.shields.io/badge/SOURCE-GITHUB-111827?style=flat-square&logo=github&logoColor=C4B5FD)](https://github.com/priyanshjhaa/Atlas)
+<a href="https://priyanshhjha.me/systems/atlas/"><img width="100%" src="./assets/system-atlas.svg" alt="Atlas system card" /></a>
+<p align="center"><a href="https://priyanshhjha.me/systems/atlas/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Atlas"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Atlas"><code>request a walkthrough</code></a></p>
 
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat&logo=nextdotjs&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-C2410C?style=flat&logo=cloudflare&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-3F6212?style=flat&logo=drizzle&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-4338CA?style=flat)
-![React Flow](https://img.shields.io/badge/React_Flow-0369A1?style=flat&logo=react&logoColor=white)
+<a href="https://priyanshhjha.me/systems/execute/"><img width="100%" src="./assets/system-execute.svg" alt="Execute system card" /></a>
+<p align="center"><a href="https://priyanshhjha.me/systems/execute/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://execute-web-i7u4.vercel.app"><code>live ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Execute"><code>source</code></a></p>
 
----
-
-### `CODEMAP` / Repository intelligence
-
-**Make an unfamiliar codebase understandable.** CodeMap imports repositories, creates structured and semantic indexes, visualizes architecture, and supports code-aware retrieval across large systems.
-
-![Repository ingestion](https://img.shields.io/badge/BUILT-REPOSITORY_INGESTION-0369A1?style=flat-square)
-![Semantic indexing](https://img.shields.io/badge/BUILT-SEMANTIC_INDEXING-7E22CE?style=flat-square)
-![Architecture views](https://img.shields.io/badge/BUILT-ARCHITECTURE_VIEWS-0F766E?style=flat-square)
-[![Live](https://img.shields.io/badge/OPEN-LIVE_PRODUCT-B45369?style=flat-square&logo=vercel&logoColor=white)](https://code-map-web-sigma.vercel.app)
-[![Source](https://img.shields.io/badge/SOURCE-GITHUB-111827?style=flat-square&logo=github&logoColor=C4B5FD)](https://github.com/priyanshjhaa/CodeMap)
-
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-15803D?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D4ED8?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-B91C1C?style=flat&logo=redis&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-7E22CE?style=flat)
-
----
-
-### `EXECUTE` / Safe agent workflows
-
-**Use natural language without surrendering control.** Execute converts requests into validated proposals, requires explicit approval before mutations, and routes approved work through deterministic, observable execution.
-
-![Approval gated](https://img.shields.io/badge/BUILT-APPROVAL_GATES-B45369?style=flat-square)
-![Tenant isolation](https://img.shields.io/badge/BUILT-TENANT_ISOLATION-4338CA?style=flat-square)
-![Idempotent actions](https://img.shields.io/badge/BUILT-IDEMPOTENT_ACTIONS-0F766E?style=flat-square)
-[![Live](https://img.shields.io/badge/OPEN-LIVE_PRODUCT-7E22CE?style=flat-square&logo=vercel&logoColor=white)](https://execute-web-i7u4.vercel.app)
-[![Source](https://img.shields.io/badge/SOURCE-GITHUB-111827?style=flat-square&logo=github&logoColor=C4B5FD)](https://github.com/priyanshjhaa/Execute)
-
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1D4ED8?style=flat&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-047857?style=flat&logo=supabase&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-3F6212?style=flat&logo=drizzle&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-C2410C?style=flat)
-![Resend](https://img.shields.io/badge/Resend-18181B?style=flat&logo=resend&logoColor=white)
+<a href="https://priyanshhjha.me/systems/codemap/"><img width="100%" src="./assets/system-codemap.svg" alt="CodeMap system card" /></a>
+<p align="center"><a href="https://priyanshhjha.me/systems/codemap/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://code-map-web-sigma.vercel.app"><code>live ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/CodeMap"><code>source</code></a></p>
 
 <details>
-<summary><strong>More shipped products</strong></summary>
+<summary><b>Earlier work</b> — <i>where the habits started</i></summary>
 <br>
 
-**Axiom** is a freelancer operations SaaS connecting proposals, projects, invoices, clients, APIs, and one shared relational model.
-
-[![Axiom live](https://img.shields.io/badge/AXIOM-LIVE-A16207?style=flat-square&logo=vercel&logoColor=white)](https://axiom-nu-six.vercel.app)
-[![Axiom source](https://img.shields.io/badge/AXIOM-SOURCE-111827?style=flat-square&logo=github&logoColor=FDE68A)](https://github.com/priyanshjhaa/Axiom)
-
-**Cinematch** is an API-driven content discovery product with recommendation flows, authentication, favorites, and saved content.
-
-[![Cinematch live](https://img.shields.io/badge/CINEMATCH-LIVE-B45369?style=flat-square&logo=vercel&logoColor=white)](https://cinematch25.vercel.app)
-[![Cinematch source](https://img.shields.io/badge/CINEMATCH-SOURCE-111827?style=flat-square&logo=github&logoColor=FDA4AF)](https://github.com/priyanshjhaa/Cinematch25)
+| | | |
+|---|---|---|
+| **Axiom** | Freelancer operations SaaS: proposals, projects, invoices and clients on one relational model. | [live](https://axiom-nu-six.vercel.app) · [source](https://github.com/priyanshjhaa/Axiom) · [case study](https://priyanshhjha.me/systems/axiom/) |
+| **Cinematch** | Content discovery with recommendation flows, auth, favourites and saved content. | [live](https://cinematch25.vercel.app) · [source](https://github.com/priyanshjhaa/Cinematch25) · [case study](https://priyanshhjha.me/systems/cinematch/) |
 
 </details>
 

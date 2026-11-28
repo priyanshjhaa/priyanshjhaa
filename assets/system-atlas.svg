@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d"><title id="t">Atlas — Engineering intelligence for understanding every software change before it ships.</title><desc id="d">Key decision: Make every impact conclusion traceable to persisted source evidence, and keep GitHub identity separate from narrowly scoped GitHub App repository access. Pipeline: Proposed Change → Source Sync → Evidence Graph → Impact Report → Verification Plan.</desc>
+<style>
+  .pulse { animation: pulse 2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .2; } }
+  .spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <radialGradient id="glowAatlas"><stop offset="0" stop-color="#e08463" stop-opacity=".22"/><stop offset="1" stop-color="#e08463" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowBatlas"><stop offset="0" stop-color="#8fc79c" stop-opacity=".12"/><stop offset="1" stop-color="#8fc79c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowCatlas"><stop offset="0" stop-color="#a99be0" stop-opacity=".12"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
+  <pattern id="dotsatlas" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ece8df" fill-opacity=".07"/></pattern>
+  <clipPath id="frameatlas"><rect x="1" y="1" width="998" height="328" rx="20"/></clipPath>
+  <filter id="grainatlas" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 .55 0"/>
+  </filter>
+  <radialGradient id="tintatlas"><stop offset="0" stop-color="#a99be0" stop-opacity=".16"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="998" height="328" rx="20" fill="#131210"/>
+<g clip-path="url(#frameatlas)">
+<circle cx="50" cy="0" r="340" fill="url(#glowAatlas)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="850" cy="330" r="300" fill="url(#glowBatlas)"><animateTransform attributeName="transform" type="translate" values="0 0;-50 -25;0 0" dur="21s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="1000" height="330" fill="url(#dotsatlas)"/>
+<rect width="1000" height="330" filter="url(#grainatlas)" opacity=".06"/>
+</g>
+<g clip-path="url(#frameatlas)"><circle cx="780" cy="160" r="300" fill="url(#tintatlas)"/></g>
+<text x="44" y="50" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="1.8" fill="#8c867b"><tspan fill="#e08463">02</tspan>  /  SOURCE-BACKED PRODUCT</text>
+<rect x="295" y="34" width="160" height="22" rx="11" fill="#a99be0" fill-opacity=".1" stroke="#a99be0" stroke-opacity=".45"/>
+<circle cx="307" cy="45" r="3.2" fill="#a99be0" class="pulse"/>
+<text x="316" y="49" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1.2" fill="#a99be0">DEPLOYMENT PENDING</text>
+<text x="42" y="112" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="54" letter-spacing="-1" fill="#ece8df">Atlas</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#b6b0a5"><tspan x="44" y="144">Engineering intelligence for understanding every software</tspan><tspan x="44" y="165">change before it ships.</tspan></text>
+<line x1="44" y1="194" x2="64" y2="194" stroke="#e08463" stroke-width="1.5"/>
+<text x="72" y="198" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#e08463">KEY DECISION</text>
+<text font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-style="italic" font-size="17" fill="#ece8df"><tspan x="44" y="222">Make every impact conclusion traceable to persisted source</tspan><tspan x="44" y="245">evidence, and keep GitHub identity separate from narrowly scoped</tspan><tspan x="44" y="268">GitHub App repository access.</tspan></text>
+<text x="44" y="304" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">Next.js · NestJS · Postgres + pgvector · BullMQ · GitHub App · Notion API</text>
+<rect x="586" y="26" width="384" height="278" rx="14" fill="#0e0d0c" fill-opacity=".82" stroke="#ece8df38"/>
+<line x1="586" y1="60" x2="970" y2="60" stroke="#ece8df1f"/>
+<circle cx="604" cy="43" r="4" fill="#e0846399"/>
+<circle cx="618" cy="43" r="4" fill="#e2b35e88"/>
+<circle cx="632" cy="43" r="4" fill="#8fc79c88"/>
+<text x="796" y="47" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">atlas — local build</text>
+<line x1="620" y1="90.0" x2="620" y2="252.0" stroke="#ece8df" stroke-opacity=".14" stroke-width="2"/>
+<line x1="620" y1="90.0" x2="620" y2="90.0" stroke="#e08463" stroke-width="2"><animate attributeName="y2" values="90.0;90.0;130.5;171.0;211.5;252.0;252.0;90.0;90.0" keyTimes="0.0000;0.0488;0.2073;0.3659;0.5244;0.6829;0.9268;0.9468;1.0000" dur="8.20s" repeatCount="indefinite"/></line>
+<circle cx="620" cy="90.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.0488;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="90.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0488;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="90.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.0488;0.1288;1" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.0488;0.1288;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<text x="642" y="95.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Proposed Change<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.0488;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="950" y="94.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">pr or planned diff  <tspan fill="#8fc79c">✓</tspan></text>
+<circle cx="620" cy="130.5" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.2073;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="130.5" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2073;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="130.5" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.2073;0.2873;1" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.2073;0.2873;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<text x="642" y="135.5" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Source Sync<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.2073;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="950" y="134.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">github app · notion  <tspan fill="#8fc79c">✓</tspan></text>
+<circle cx="620" cy="171.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.3659;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="171.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.3659;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="171.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.3659;0.4459;1" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.3659;0.4459;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<text x="642" y="176.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Evidence Graph<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.3659;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="950" y="175.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">cross-repo · pgvector  <tspan fill="#8fc79c">✓</tspan></text>
+<circle cx="620" cy="211.5" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.5244;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="211.5" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.5244;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="211.5" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.5244;0.6044;1" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.5244;0.6044;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<text x="642" y="216.5" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Impact Report<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.5244;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="950" y="215.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">persisted citations  <tspan fill="#8fc79c">✓</tspan></text>
+<circle cx="620" cy="252.0" r="7" fill="#0e0d0c" stroke="#8c867b" stroke-width="1.5"><animate attributeName="stroke" values="#8c867b;#e08463;#e08463;#8c867b" keyTimes="0;0.6829;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="252.0" r="3.2" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.6829;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></circle>
+<circle cx="620" cy="252.0" r="7" fill="none" stroke="#e08463" opacity="0"><animate attributeName="r" values="7;7;20;20" keyTimes="0;0.6829;0.7629;1" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;0;0" keyTimes="0;0.6829;0.7629;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<text x="642" y="257.0" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#8c867b">Verification Plan<animate attributeName="fill" values="#8c867b;#ece8df;#ece8df;#8c867b" keyTimes="0;0.6829;0.9268;1" dur="8.20s" repeatCount="indefinite" calcMode="discrete"/></text>
+<text x="950" y="256.0" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">what to test next  <tspan fill="#8fc79c">✓</tspan></text>
+<circle cx="620" cy="90.0" r="4.5" fill="#ece8df"><animate attributeName="cy" values="90.0;90.0;130.5;171.0;211.5;252.0;252.0;90.0;90.0" keyTimes="0.0000;0.0488;0.2073;0.3659;0.5244;0.6829;0.9268;0.9468;1.0000" dur="8.20s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.9268;0.9368;.995;1" dur="8.20s" repeatCount="indefinite"/></circle>
+<line x1="602" y1="274" x2="954" y2="274" stroke="#ece8df1f"/>
+<circle cx="608" cy="290" r="3" fill="#a99be0" class="pulse"/>
+<text x="618" y="294" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#b6b0a5">runs end to end locally · staging next</text>
+<rect x="1" y="1" width="998" height="328" rx="20" fill="none" stroke="#ece8df38"/>
+</svg>
