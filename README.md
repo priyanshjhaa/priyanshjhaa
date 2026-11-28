@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img width="100%" src="./assets/hero-light.svg" alt="Priyansh Jha, full-stack product engineer. Figure 00: exploded view of the six layers I own, end to end." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-exploded-dark.svg" />
+  <img width="100%" src="./assets/hero-exploded-light.svg" alt="Priyansh Jha, full-stack product engineer. Figure 00: exploded view of the six layers I own, end to end." />
 </picture>
 
 <a href="https://priyanshhjha.me"><code>priyanshhjha.me ↗</code></a>&nbsp;&nbsp;
