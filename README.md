@@ -15,7 +15,7 @@
 
 <br>
 
-## `~ % whoami`
+## About
 
 I'm Priyansh, a full-stack product engineer drawn to **the unglamorous middle of software**: the data model, the execution path, the part that still has to work after the demo.
 
@@ -32,9 +32,9 @@ ai_actions     : propose → approve    # humans hold the button
 
 <br>
 
-## `systems:`
+## Selected systems
 
-> Skip the wall of logos. Here is each system I built, the decision that shaped it, and how far along it really is.
+> Each figure is the real architecture: what I built, the decision that shaped it, and how far along it honestly is.
 
 <a href="https://priyanshhjha.me/systems/sprout/">
 <picture>
@@ -81,11 +81,17 @@ ai_actions     : propose → approve    # humans hold the button
 
 <br>
 
-<img width="100%" src="./assets/stack-map.svg" alt="stack: traced, not listed. Every tool linked to the systems it shipped in" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img width="100%" src="./assets/stack-light.svg" alt="Figure 05: dependency matrix of tools by system" />
+</picture>
 
 <br>
 
-<img width="100%" src="./assets/shipping-trail.svg" alt="shipped: March to September 2026" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/changelog-dark.svg" />
+  <img width="100%" src="./assets/changelog-light.svg" alt="Figure 06: changelog, March to September 2026" />
+</picture>
 
 <table>
 <tr>
@@ -114,7 +120,12 @@ ai_actions     : propose → approve    # humans hold the button
 
 <br>
 
-<a href="mailto:priyanshjhaa17@gmail.com"><img width="100%" src="./assets/footer.svg" alt="let's build something real: you, email, next system" /></a>
+<a href="mailto:priyanshjhaa17@gmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <img width="100%" src="./assets/footer-light.svg" alt="Let's build something that has to work. Open to remote product roles." />
+</picture>
+</a>
 
 <div align="center">
 
