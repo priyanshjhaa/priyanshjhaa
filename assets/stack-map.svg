@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="t d"><title id="t">stack.map — every tool, traced to where it shipped</title><desc id="d">A bipartite map linking six projects to the nineteen tools they use; each project lights up its tools in turn. Next.js: Sprout, Atlas, CodeMap, Execute, Axiom. React: Sprout, Axiom, Cinematch. TanStack Query: Sprout. TypeScript: Sprout, Execute. Go: Sprout. Node.js: Atlas, CodeMap. PostgreSQL: Sprout, Atlas, CodeMap. Drizzle: Sprout, Execute. Prisma: Axiom. Supabase: Execute, Axiom. Firebase: Cinematch. Redis: Atlas, CodeMap. Docker: Sprout. Better Auth: Atlas. LLMs: Atlas, CodeMap, Execute. GitHub App: Atlas. Notion API: Atlas. Resend: Execute. Media APIs: Cinematch.</desc>
+<style>
+  .hl { opacity: 0; animation: hl 18.0s linear infinite; }
+  @keyframes hl { 0% { opacity: 0; } 1.33% { opacity: 1; } 15.33% { opacity: 1; } 16.67% { opacity: 0; } 100% { opacity: 0; } }
+  .hl.flow { stroke-dasharray: 3 7; animation: hl 18.0s linear infinite, flow 1.2s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -20; } }
+  @media (prefers-reduced-motion: reduce) { .hl, .flow { animation: none; } }
+</style>
+<defs>
+  <radialGradient id="glowAsm"><stop offset="0" stop-color="#e08463" stop-opacity=".22"/><stop offset="1" stop-color="#e08463" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowBsm"><stop offset="0" stop-color="#8fc79c" stop-opacity=".12"/><stop offset="1" stop-color="#8fc79c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowCsm"><stop offset="0" stop-color="#a99be0" stop-opacity=".12"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
+  <pattern id="dotssm" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ece8df" fill-opacity=".07"/></pattern>
+  <clipPath id="framesm"><rect x="1" y="1" width="998" height="518" rx="20"/></clipPath>
+  <filter id="grainsm" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 .55 0"/>
+  </filter></defs>
+<rect x="1" y="1" width="998" height="518" rx="20" fill="#131210"/>
+<g clip-path="url(#framesm)">
+<circle cx="0" cy="260" r="360" fill="url(#glowAsm)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="1000" cy="0" r="320" fill="url(#glowCsm)"><animateTransform attributeName="transform" type="translate" values="0 0;-50 -25;0 0" dur="21s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="600" cy="520" r="300" fill="url(#glowBsm)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="26s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="1000" height="520" fill="url(#dotssm)"/>
+<rect width="1000" height="520" filter="url(#grainsm)" opacity=".06"/>
+</g>
+<line x1="1" y1="48" x2="999" y2="48" stroke="#ece8df1f"/>
+<circle cx="26" cy="24" r="5" fill="#e0846399"/>
+<circle cx="42" cy="24" r="5" fill="#e2b35e88"/>
+<circle cx="58" cy="24" r="5" fill="#8fc79c88"/>
+<text x="86" y="29" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ece8df">stack.map</text>
+<text x="974" y="29" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">every tool, traced to where it shipped</text>
+<text x="500" y="108" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">Sprout</text>
+<text x="500" y="108" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:0.0s">Sprout</text>
+<text x="500" y="126" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#e2b35e" fill-opacity=".85">building</text>
+<circle cx="404" cy="101" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="101" r="4.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<circle cx="596" cy="101" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="101" r="4.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="500" y="168" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">Atlas</text>
+<text x="500" y="168" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:3.0s">Atlas</text>
+<text x="500" y="186" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#a99be0" fill-opacity=".85">pending deploy</text>
+<circle cx="404" cy="161" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="161" r="4.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<circle cx="596" cy="161" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="161" r="4.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="500" y="228" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">CodeMap</text>
+<text x="500" y="228" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:6.0s">CodeMap</text>
+<text x="500" y="246" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8fc79c" fill-opacity=".85">live</text>
+<circle cx="404" cy="221" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="221" r="4.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<circle cx="596" cy="221" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="221" r="4.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="500" y="288" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">Execute</text>
+<text x="500" y="288" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:9.0s">Execute</text>
+<text x="500" y="306" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8fc79c" fill-opacity=".85">live</text>
+<circle cx="404" cy="281" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="281" r="4.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<circle cx="596" cy="281" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="281" r="4.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="500" y="348" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">Axiom</text>
+<text x="500" y="348" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:12.0s">Axiom</text>
+<text x="500" y="366" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8fc79c" fill-opacity=".85">live · maintained</text>
+<circle cx="404" cy="341" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="341" r="4.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<circle cx="596" cy="341" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="341" r="4.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<text x="500" y="408" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#b6b0a5">Cinematch</text>
+<text x="500" y="408" text-anchor="middle" font-family="Newsreader,'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif" font-size="24" fill="#ece8df" class="hl" style="animation-delay:15.0s">Cinematch</text>
+<text x="500" y="426" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" fill="#8c867b" fill-opacity=".85">live · archived</text>
+<circle cx="404" cy="401" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="404" cy="401" r="4.5" fill="#e08463" class="hl" style="animation-delay:15.0s"/>
+<circle cx="596" cy="401" r="4.5" fill="#131210" stroke="#8c867b"/>
+<circle cx="596" cy="401" r="4.5" fill="#e08463" class="hl" style="animation-delay:15.0s"/>
+<text x="272" y="92" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">INTERFACE</text>
+<text x="272" y="213" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">LANGUAGE</text>
+<text x="272" y="334" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">DATA</text>
+<text x="728" y="92" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">INFRA</text>
+<text x="728" y="213" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">AI</text>
+<text x="728" y="278" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.6" fill="#e08463" fill-opacity=".8">INTEGRATIONS</text>
+<path d="M399 101 C 334 101, 336 115, 271 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 161 C 334 161, 336 115, 271 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 221 C 334 221, 336 115, 271 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 281 C 334 281, 336 115, 271 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 341 C 334 341, 336 115, 271 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 143, 271 143" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 341 C 334 341, 336 143, 271 143" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 401 C 334 401, 336 143, 271 143" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 171, 271 171" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 236, 271 236" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 281 C 334 281, 336 236, 271 236" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 264, 271 264" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 161 C 334 161, 336 292, 271 292" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 221 C 334 221, 336 292, 271 292" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 357, 271 357" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 161 C 334 161, 336 357, 271 357" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 221 C 334 221, 336 357, 271 357" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 385, 271 385" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 281 C 334 281, 336 385, 271 385" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 341 C 334 341, 336 413, 271 413" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 281 C 334 281, 336 441, 271 441" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 341 C 334 341, 336 441, 271 441" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 401 C 334 401, 336 469, 271 469" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 161 C 666 161, 664 115, 729 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 221 C 666 221, 664 115, 729 115" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 101 C 666 101, 664 143, 729 143" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 161 C 666 161, 664 171, 729 171" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 161 C 666 161, 664 236, 729 236" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 221 C 666 221, 664 236, 729 236" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 281 C 666 281, 664 236, 729 236" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 161 C 666 161, 664 301, 729 301" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 161 C 666 161, 664 329, 729 329" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 281 C 666 281, 664 357, 729 357" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M601 401 C 666 401, 664 385, 729 385" fill="none" stroke="#ece8df" stroke-opacity=".08"/>
+<path d="M399 101 C 334 101, 336 115, 271 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 161 C 334 161, 336 115, 271 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M399 221 C 334 221, 336 115, 271 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:6.0s, 0s"/>
+<path d="M399 281 C 334 281, 336 115, 271 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M399 341 C 334 341, 336 115, 271 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:12.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 143, 271 143" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 341 C 334 341, 336 143, 271 143" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:12.0s, 0s"/>
+<path d="M399 401 C 334 401, 336 143, 271 143" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:15.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 171, 271 171" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 236, 271 236" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 281 C 334 281, 336 236, 271 236" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 264, 271 264" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 161 C 334 161, 336 292, 271 292" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M399 221 C 334 221, 336 292, 271 292" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:6.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 357, 271 357" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 161 C 334 161, 336 357, 271 357" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M399 221 C 334 221, 336 357, 271 357" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:6.0s, 0s"/>
+<path d="M399 101 C 334 101, 336 385, 271 385" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M399 281 C 334 281, 336 385, 271 385" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M399 341 C 334 341, 336 413, 271 413" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:12.0s, 0s"/>
+<path d="M399 281 C 334 281, 336 441, 271 441" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M399 341 C 334 341, 336 441, 271 441" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:12.0s, 0s"/>
+<path d="M399 401 C 334 401, 336 469, 271 469" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:15.0s, 0s"/>
+<path d="M601 161 C 666 161, 664 115, 729 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M601 221 C 666 221, 664 115, 729 115" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:6.0s, 0s"/>
+<path d="M601 101 C 666 101, 664 143, 729 143" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:0.0s, 0s"/>
+<path d="M601 161 C 666 161, 664 171, 729 171" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M601 161 C 666 161, 664 236, 729 236" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M601 221 C 666 221, 664 236, 729 236" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:6.0s, 0s"/>
+<path d="M601 281 C 666 281, 664 236, 729 236" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M601 161 C 666 161, 664 301, 729 301" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M601 161 C 666 161, 664 329, 729 329" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:3.0s, 0s"/>
+<path d="M601 281 C 666 281, 664 357, 729 357" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:9.0s, 0s"/>
+<path d="M601 401 C 666 401, 664 385, 729 385" fill="none" stroke="#e08463" stroke-opacity=".8" stroke-width="1.3" class="hl flow" style="animation-delay:15.0s, 0s"/>
+<circle cx="266" cy="115" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Next.js</text>
+<circle cx="266" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">Next.js</text>
+<circle cx="266" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">Next.js</text>
+<circle cx="266" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:6.0s">Next.js</text>
+<circle cx="266" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">Next.js</text>
+<circle cx="266" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<text x="254" y="119.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:12.0s">Next.js</text>
+<text x="195" y="119.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×5</text>
+<circle cx="266" cy="143" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="147.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">React</text>
+<circle cx="266" cy="143" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="147.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">React</text>
+<circle cx="266" cy="143" r="3.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<text x="254" y="147.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:12.0s">React</text>
+<circle cx="266" cy="143" r="3.5" fill="#e08463" class="hl" style="animation-delay:15.0s"/>
+<text x="254" y="147.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:15.0s">React</text>
+<text x="210" y="147.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×3</text>
+<circle cx="266" cy="171" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="175.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">TanStack Query</text>
+<circle cx="266" cy="171" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="175.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">TanStack Query</text>
+<text x="144" y="175.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="266" cy="236" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="240.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">TypeScript</text>
+<circle cx="266" cy="236" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="240.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">TypeScript</text>
+<circle cx="266" cy="236" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="254" y="240.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">TypeScript</text>
+<text x="173" y="240.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×2</text>
+<circle cx="266" cy="264" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="268.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Go</text>
+<circle cx="266" cy="264" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="268.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">Go</text>
+<text x="231" y="268.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="266" cy="292" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="296.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Node.js</text>
+<circle cx="266" cy="292" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="254" y="296.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">Node.js</text>
+<circle cx="266" cy="292" r="3.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="254" y="296.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:6.0s">Node.js</text>
+<text x="195" y="296.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×2</text>
+<circle cx="266" cy="357" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="361.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">PostgreSQL</text>
+<circle cx="266" cy="357" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="361.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">PostgreSQL</text>
+<circle cx="266" cy="357" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="254" y="361.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">PostgreSQL</text>
+<circle cx="266" cy="357" r="3.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="254" y="361.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:6.0s">PostgreSQL</text>
+<text x="173" y="361.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×3</text>
+<circle cx="266" cy="385" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="389.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Drizzle</text>
+<circle cx="266" cy="385" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="254" y="389.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">Drizzle</text>
+<circle cx="266" cy="385" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="254" y="389.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">Drizzle</text>
+<text x="195" y="389.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×2</text>
+<circle cx="266" cy="413" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="417.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Prisma</text>
+<circle cx="266" cy="413" r="3.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<text x="254" y="417.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:12.0s">Prisma</text>
+<text x="202" y="417.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="266" cy="441" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="445.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Supabase</text>
+<circle cx="266" cy="441" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="254" y="445.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">Supabase</text>
+<circle cx="266" cy="441" r="3.5" fill="#e08463" class="hl" style="animation-delay:12.0s"/>
+<text x="254" y="445.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:12.0s">Supabase</text>
+<text x="188" y="445.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×2</text>
+<circle cx="266" cy="469" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="254" y="473.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Firebase</text>
+<circle cx="266" cy="469" r="3.5" fill="#e08463" class="hl" style="animation-delay:15.0s"/>
+<text x="254" y="473.5" text-anchor="end" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:15.0s">Firebase</text>
+<text x="188" y="473.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="115" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="119.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Redis</text>
+<circle cx="734" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="746" y="119.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">Redis</text>
+<circle cx="734" cy="115" r="3.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="746" y="119.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:6.0s">Redis</text>
+<text x="790" y="119.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×2</text>
+<circle cx="734" cy="143" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="147.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Docker</text>
+<circle cx="734" cy="143" r="3.5" fill="#e08463" class="hl" style="animation-delay:0.0s"/>
+<text x="746" y="147.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:0.0s">Docker</text>
+<text x="798" y="147.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="171" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="175.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Better Auth</text>
+<circle cx="734" cy="171" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="746" y="175.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">Better Auth</text>
+<text x="834" y="175.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="236" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="240.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">LLMs</text>
+<circle cx="734" cy="236" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="746" y="240.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">LLMs</text>
+<circle cx="734" cy="236" r="3.5" fill="#e08463" class="hl" style="animation-delay:6.0s"/>
+<text x="746" y="240.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:6.0s">LLMs</text>
+<circle cx="734" cy="236" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="746" y="240.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">LLMs</text>
+<text x="783" y="240.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×3</text>
+<circle cx="734" cy="301" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="305.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">GitHub App</text>
+<circle cx="734" cy="301" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="746" y="305.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">GitHub App</text>
+<text x="827" y="305.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="329" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="333.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Notion API</text>
+<circle cx="734" cy="329" r="3.5" fill="#e08463" class="hl" style="animation-delay:3.0s"/>
+<text x="746" y="333.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:3.0s">Notion API</text>
+<text x="827" y="333.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="357" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="361.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Resend</text>
+<circle cx="734" cy="357" r="3.5" fill="#e08463" class="hl" style="animation-delay:9.0s"/>
+<text x="746" y="361.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:9.0s">Resend</text>
+<text x="798" y="361.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<circle cx="734" cy="385" r="3.5" fill="#131210" stroke="#8c867b"/>
+<text x="746" y="389.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#8c867b">Media APIs</text>
+<circle cx="734" cy="385" r="3.5" fill="#e08463" class="hl" style="animation-delay:15.0s"/>
+<text x="746" y="389.5" text-anchor="start" font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#ece8df" class="hl" style="animation-delay:15.0s">Media APIs</text>
+<text x="827" y="389.5" text-anchor="start" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8c867b">×1</text>
+<line x1="1" y1="480" x2="999" y2="480" stroke="#ece8df1f"/>
+<text x="26" y="505" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">19 tools · 6 systems · <tspan fill="#e08463">0 logos</tspan></text>
+<text x="974" y="505" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">a tool counts only once it has shipped somewhere</text>
+<rect x="1" y="1" width="998" height="518" rx="20" fill="none" stroke="#ece8df38"/>
+</svg>

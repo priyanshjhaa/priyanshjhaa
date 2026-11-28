@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="t d"><title id="t">Shipping trail, March to September 2026</title><desc id="d">A timeline that draws itself month by month. MAR: Execute — Async validation pipeline experiments; CodeMap — Started architecture visualisation and retrieval. APR: Execute — Rebuilt the engine around deterministic orchestration; Execute — Queue-backed workflow handling. MAY: CodeMap — Repository import pipeline; CodeMap — Deeper architecture surfaces. AUG: Atlas — GitHub + Notion sync, cross-repo graphs, persisted impact reports; Execute — Approval-gated actions, tenant-safe tools, failure monitor. SEP: Sprout — Responsive prototype, Postgres foundation, first Go binary; Sprout — Path from typed mocks to a versioned control API.</desc>
+<style>
+  .now { transform-box: fill-box; transform-origin: center; animation: now 2.2s ease-out infinite; }
+  @keyframes now { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .now { animation: none; } }
+</style>
+<defs>
+  <radialGradient id="glowAtr"><stop offset="0" stop-color="#e08463" stop-opacity=".22"/><stop offset="1" stop-color="#e08463" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowBtr"><stop offset="0" stop-color="#8fc79c" stop-opacity=".12"/><stop offset="1" stop-color="#8fc79c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowCtr"><stop offset="0" stop-color="#a99be0" stop-opacity=".12"/><stop offset="1" stop-color="#a99be0" stop-opacity="0"/></radialGradient>
+  <pattern id="dotstr" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#ece8df" fill-opacity=".07"/></pattern>
+  <clipPath id="frametr"><rect x="1" y="1" width="998" height="348" rx="20"/></clipPath>
+  <filter id="graintr" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 .93  0 0 0 0 .91  0 0 0 0 .87  0 0 0 .55 0"/>
+  </filter></defs>
+<rect x="1" y="1" width="998" height="348" rx="20" fill="#131210"/>
+<g clip-path="url(#frametr)">
+<circle cx="950" cy="35" r="340" fill="url(#glowAtr)"><animateTransform attributeName="transform" type="translate" values="0 0;60 30;0 0" dur="16s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<circle cx="100" cy="315" r="300" fill="url(#glowCtr)"><animateTransform attributeName="transform" type="translate" values="0 0;-50 -25;0 0" dur="21s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+<rect width="1000" height="350" fill="url(#dotstr)"/>
+<rect width="1000" height="350" filter="url(#graintr)" opacity=".06"/>
+</g>
+<line x1="1" y1="48" x2="999" y2="48" stroke="#ece8df1f"/>
+<circle cx="26" cy="24" r="5" fill="#e0846399"/>
+<circle cx="42" cy="24" r="5" fill="#e2b35e88"/>
+<circle cx="58" cy="24" r="5" fill="#8fc79c88"/>
+<text x="86" y="29" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#ece8df">git log <tspan fill="#8c867b">--since=2026-03 --all-projects</tspan></text>
+<text x="974" y="29" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8c867b">claims fade. shipping leaves a trail.</text>
+<line x1="60" y1="104" x2="940" y2="104" stroke="#ece8df" stroke-opacity=".12" stroke-dasharray="2 5"/>
+<line x1="60" y1="104" x2="782" y2="104" stroke="#e08463" stroke-width="2" stroke-dasharray="722" stroke-dashoffset="722"><animate attributeName="stroke-dashoffset" values="722;0;0;722" keyTimes="0;0.357;.94;1" dur="14.0s" repeatCount="indefinite"/></line>
+<circle cx="78" cy="104" r="6" fill="#131210" stroke="#8c867b" stroke-width="1.5"/>
+<circle cx="78" cy="104" r="6" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.009;0.019;.94;1" dur="14.0s" repeatCount="indefinite"/></circle>
+<text x="78" y="86" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#b6b0a5">MAR <tspan fill="#8c867b">’26</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.009;0.049;.94;1" dur="14.0s" repeatCount="indefinite"/>
+<rect x="66" y="132" width="64" height="18" rx="9" fill="#e08463" fill-opacity=".12" stroke="#e08463" stroke-opacity=".4"/>
+<text x="75" y="145" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e08463">Execute</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="66" y="170">Async validation pipeline</tspan><tspan x="66" y="188">experiments</tspan></text>
+<rect x="66" y="216" width="64" height="18" rx="9" fill="#e2b35e" fill-opacity=".12" stroke="#e2b35e" stroke-opacity=".4"/>
+<text x="75" y="229" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e2b35e">CodeMap</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="66" y="254">Started architecture</tspan><tspan x="66" y="272">visualisation and</tspan><tspan x="66" y="290">retrieval</tspan></text>
+</g>
+<circle cx="254" cy="104" r="6" fill="#131210" stroke="#8c867b" stroke-width="1.5"/>
+<circle cx="254" cy="104" r="6" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.096;0.106;.94;1" dur="14.0s" repeatCount="indefinite"/></circle>
+<text x="254" y="86" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#b6b0a5">APR <tspan fill="#8c867b">’26</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.096;0.136;.94;1" dur="14.0s" repeatCount="indefinite"/>
+<rect x="242" y="132" width="64" height="18" rx="9" fill="#e08463" fill-opacity=".12" stroke="#e08463" stroke-opacity=".4"/>
+<text x="251" y="145" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e08463">Execute</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="242" y="170">Rebuilt the engine around</tspan><tspan x="242" y="188">deterministic</tspan><tspan x="242" y="206">orchestration</tspan></text>
+<rect x="242" y="234" width="64" height="18" rx="9" fill="#e08463" fill-opacity=".12" stroke="#e08463" stroke-opacity=".4"/>
+<text x="251" y="247" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e08463">Execute</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="242" y="272">Queue-backed workflow</tspan><tspan x="242" y="290">handling</tspan></text>
+</g>
+<circle cx="430" cy="104" r="6" fill="#131210" stroke="#8c867b" stroke-width="1.5"/>
+<circle cx="430" cy="104" r="6" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.183;0.193;.94;1" dur="14.0s" repeatCount="indefinite"/></circle>
+<text x="430" y="86" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#b6b0a5">MAY <tspan fill="#8c867b">’26</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.183;0.223;.94;1" dur="14.0s" repeatCount="indefinite"/>
+<rect x="418" y="132" width="64" height="18" rx="9" fill="#e2b35e" fill-opacity=".12" stroke="#e2b35e" stroke-opacity=".4"/>
+<text x="427" y="145" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e2b35e">CodeMap</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="418" y="170">Repository import</tspan><tspan x="418" y="188">pipeline</tspan></text>
+<rect x="418" y="216" width="64" height="18" rx="9" fill="#e2b35e" fill-opacity=".12" stroke="#e2b35e" stroke-opacity=".4"/>
+<text x="427" y="229" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e2b35e">CodeMap</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="418" y="254">Deeper architecture</tspan><tspan x="418" y="272">surfaces</tspan></text>
+</g>
+<circle cx="606" cy="104" r="6" fill="#131210" stroke="#8c867b" stroke-width="1.5"/>
+<circle cx="606" cy="104" r="6" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.270;0.280;.94;1" dur="14.0s" repeatCount="indefinite"/></circle>
+<text x="606" y="86" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#b6b0a5">AUG <tspan fill="#8c867b">’26</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.270;0.310;.94;1" dur="14.0s" repeatCount="indefinite"/>
+<rect x="594" y="132" width="51" height="18" rx="9" fill="#a99be0" fill-opacity=".12" stroke="#a99be0" stroke-opacity=".4"/>
+<text x="603" y="145" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#a99be0">Atlas</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="594" y="170">GitHub + Notion sync,</tspan><tspan x="594" y="188">cross-repo graphs,</tspan><tspan x="594" y="206">persisted impact reports</tspan></text>
+<rect x="594" y="234" width="64" height="18" rx="9" fill="#e08463" fill-opacity=".12" stroke="#e08463" stroke-opacity=".4"/>
+<text x="603" y="247" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#e08463">Execute</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="594" y="272">Approval-gated actions,</tspan><tspan x="594" y="290">tenant-safe tools,</tspan><tspan x="594" y="308">failure monitor</tspan></text>
+</g>
+<circle cx="782" cy="104" r="6" fill="#131210" stroke="#8c867b" stroke-width="1.5"/>
+<circle cx="782" cy="104" r="6" fill="#e08463" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.357;0.367;.94;1" dur="14.0s" repeatCount="indefinite"/></circle>
+<circle cx="782" cy="104" r="6" fill="none" stroke="#e08463" class="now"/>
+<text x="782" y="64" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" letter-spacing="1.4" fill="#e08463">YOU ARE HERE</text>
+<text x="782" y="86" text-anchor="middle" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#ece8df">SEP <tspan fill="#8c867b">’26</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.357;0.397;.94;1" dur="14.0s" repeatCount="indefinite"/>
+<rect x="770" y="132" width="58" height="18" rx="9" fill="#8fc79c" fill-opacity=".12" stroke="#8fc79c" stroke-opacity=".4"/>
+<text x="779" y="145" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8fc79c">Sprout</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="770" y="170">Responsive prototype,</tspan><tspan x="770" y="188">Postgres foundation,</tspan><tspan x="770" y="206">first Go binary</tspan></text>
+<rect x="770" y="234" width="58" height="18" rx="9" fill="#8fc79c" fill-opacity=".12" stroke="#8fc79c" stroke-opacity=".4"/>
+<text x="779" y="247" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#8fc79c">Sprout</text>
+<text font-family="Geist,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#b6b0a5"><tspan x="770" y="272">Path from typed mocks to</tspan><tspan x="770" y="290">a versioned control API</tspan></text>
+</g>
+<rect x="1" y="1" width="998" height="348" rx="20" fill="none" stroke="#ece8df38"/>
+</svg>
