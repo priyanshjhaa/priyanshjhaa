@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/launch-console.svg" alt="Animated product builder launch console for Priyansh Jha" />
+<img width="100%" src="./assets/hero.svg" alt="Priyansh Jha — I make complex systems feel clear." />
 
 <br>
 
