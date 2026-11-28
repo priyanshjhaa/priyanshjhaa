@@ -112,8 +112,8 @@
 
 <a href="mailto:priyanshjhaa17@gmail.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-iso-dark.svg" />
-  <img width="100%" src="./assets/footer-iso-light.svg" alt="Let's build something that has to work. Exploded view of a message climbing from inbox to an open seat on your team; open to remote product roles." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-panel-dark.svg" />
+  <img width="100%" src="./assets/footer-panel-light.svg" alt="Let's build something that has to work. Open to remote product roles, based in India (IST); email is the fastest reply." />
 </picture>
 </a>
 
