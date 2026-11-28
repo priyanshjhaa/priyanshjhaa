@@ -15,20 +15,10 @@
 
 <br>
 
-## About
-
-I'm Priyansh, a full-stack product engineer drawn to **the unglamorous middle of software**: the data model, the execution path, the part that still has to work after the demo.
-
-I take loosely defined problems and give them a spine: a usable interface, explicit state, and safeguards wherever a mistake gets expensive. Based in India (IST), async-first, open to remote startup roles.
-
-```yaml
-# principles.yml
-model_first    : true                 # boxes and arrows before UI
-critical_paths : deterministic        # observable, boring on purpose
-ownership      : interface → infra    # one owner, end to end
-shipping       : early, then harden   # real usage beats guesses
-ai_actions     : propose → approve    # humans hold the button
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-iso-dark.svg" />
+  <img width="100%" src="./assets/about-iso-light.svg" alt="About: I'm Priyansh, a full-stack product engineer drawn to the unglamorous middle of software: the data model, the execution path, the part that still has to work after the demo. I take loosely defined problems and give them a spine: a usable interface, explicit state, and safeguards wherever a mistake gets expensive. Based in India (IST), async-first, open to remote startup roles. Principles: model first, deterministic critical paths, ownership from interface to infra, ship early then harden, AI actions propose and humans approve." />
+</picture>
 
 <br>
 
