@@ -1,6 +1,9 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="priyansh builds systems: product and systems feed into proof of work, which branches into Sprout, Atlas, Execute and CodeMap" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img width="100%" src="./assets/hero-light.svg" alt="Priyansh Jha, full-stack product engineer. Figure 00: the layers I own, end to end." />
+</picture>
 
 <a href="https://priyanshhjha.me"><code>priyanshhjha.me ↗</code></a>&nbsp;&nbsp;
 <a href="mailto:priyanshjhaa17@gmail.com"><code>email</code></a>&nbsp;&nbsp;
@@ -39,7 +42,12 @@ ai_actions     : propose → approve    # humans hold the button
 <a href="https://priyanshhjha.me/systems/atlas/"><img width="100%" src="./assets/system-atlas.svg" alt="Atlas system card" /></a>
 <p align="center"><a href="https://priyanshhjha.me/systems/atlas/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Atlas"><code>source</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:priyanshjhaa17@gmail.com?subject=Walkthrough%20request%3A%20Atlas"><code>request a walkthrough</code></a></p>
 
-<a href="https://priyanshhjha.me/systems/execute/"><img width="100%" src="./assets/system-execute.svg" alt="Execute system card" /></a>
+<a href="https://priyanshhjha.me/systems/execute/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-execute-dark.svg" />
+  <img width="100%" src="./assets/system-execute-light.svg" alt="Figure 03: Execute request lifecycle as a sequence diagram" />
+</picture>
+</a>
 <p align="center"><a href="https://priyanshhjha.me/systems/execute/"><code>case study ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://execute-web-i7u4.vercel.app"><code>live ↗</code></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/priyanshjhaa/Execute"><code>source</code></a></p>
 
 <a href="https://priyanshhjha.me/systems/codemap/"><img width="100%" src="./assets/system-codemap.svg" alt="CodeMap system card" /></a>
