@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Priyansh Jha — I make complex systems feel clear." />
+<img width="100%" src="./assets/hero.svg" alt="priyansh builds systems: product and systems feed into proof of work, which branches into Sprout, Atlas, Execute and CodeMap" />
 
 <a href="https://priyanshhjha.me"><code>priyanshhjha.me ↗</code></a>&nbsp;&nbsp;
 <a href="mailto:priyanshjhaa17@gmail.com"><code>email</code></a>&nbsp;&nbsp;
