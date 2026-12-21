@@ -11,6 +11,8 @@
 <a href="https://x.com/PriyaanshhJhaa"><code>x</code></a>&nbsp;
 <a href="https://priyanshhjha.me/resume.pdf"><code>cv.pdf</code></a>
 
+<img src="https://komarev.com/ghpvc/?username=priyanshjhaa&style=flat-square&color=3ecf8e&label=visits" alt="profile visits" />
+
 </div>
 
 <br>
@@ -46,6 +48,22 @@ ai_actions     : propose → approve    # humans hold the button
 | **[`cinematch/`](https://priyanshhjha.me/systems/cinematch/)** | Content discovery with recommendation flows, auth and saved lists. | [open ↗](https://cinematch25.vercel.app) · [source](https://github.com/priyanshjhaa/Cinematch25) |
 
 </details>
+
+#### `~ $ which -a tools`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=dark&perline=14" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=light&perline=14" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
+</picture>
+
+<sub>Only tools that have shipped in at least one system above.</sub>
+
+#### `~ $ gh stats`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=priyanshjhaa&show_icons=true&hide_border=true&hide_rank=true&custom_title=gh%20stats%20--user%20priyanshjhaa&bg_color=00000000&title_color=3ecf8e&icon_color=3ecf8e&text_color=a1a1a1&card_width=420" />
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshjhaa&show_icons=true&hide_border=true&hide_rank=true&custom_title=gh%20stats%20--user%20priyanshjhaa&bg_color=00000000&title_color=16a34a&icon_color=16a34a&text_color=525252&card_width=420" alt="GitHub stats for priyanshjhaa" />
+</picture>
 
 #### `~ $ cat now.md`
 
