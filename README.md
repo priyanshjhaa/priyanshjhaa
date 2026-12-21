@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <img width="100%" src="./assets/terminal-light.svg" alt="Terminal session. whoami: Priyansh Jha, full-stack product engineer. cat focus.txt: developer tools, workflow systems and SaaS, from the interface to the execution engine. echo $STATUS: open to remote roles, India (IST), async-first." />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
+  <img width="100%" src="./assets/neofetch-light.svg" alt="neofetch in a terminal: priyansh@github. role: full-stack product engineer. focus: developer tools, workflow systems, SaaS. scope: interface to execution engine. stack: TypeScript, Go, Postgres, Redis. systems: 6 built, 3 live. based: India (IST), async-first. status: open to remote roles." />
 </picture>
 
 <a href="https://priyanshhjha.me"><code>priyanshhjha.me ↗</code></a>&nbsp;
@@ -51,8 +51,7 @@ ai_actions     : propose → approve    # humans hold the button
 
 #### `~ $ which -a tools`
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=dark&perline=13#gh-dark-mode-only" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=light&perline=13#gh-light-mode-only" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=dark&perline=13" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
 
 <sub>Only tools that have shipped in at least one system above.</sub>
 
