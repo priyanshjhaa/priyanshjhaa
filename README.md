@@ -65,6 +65,19 @@ ai_actions     : propose → approve    # humans hold the button
   <img src="https://github-readme-stats.vercel.app/api?username=priyanshjhaa&show_icons=true&hide_border=true&hide_rank=true&custom_title=gh%20stats%20--user%20priyanshjhaa&bg_color=00000000&title_color=16a34a&icon_color=16a34a&text_color=525252&card_width=420" alt="GitHub stats for priyanshjhaa" />
 </picture>
 
+#### `~ $ git log --all --since=90.days`
+
+<!-- BUILD-LOG:START -->
+```text
+2026-12-16  finright          7 pushes
+2026-12-16  portfolio-        3 pushes
+2026-12-06  devtrack          2 pushes
+2026-11-30  sprout            4 pushes
+```
+<!-- BUILD-LOG:END -->
+
+<sub>Refreshed daily from public activity by <a href=".github/workflows/build-log.yml"><code>build-log.yml</code></a>.</sub>
+
 #### `~ $ cat now.md`
 
 - Building Sprout's Go control API for small, agent-built apps
