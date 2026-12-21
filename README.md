@@ -52,8 +52,8 @@ ai_actions     : propose → approve    # humans hold the button
 #### `~ $ which -a tools`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=dark&perline=14" />
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,go,nodejs,postgres,prisma,supabase,firebase,redis,docker,vercel,git&theme=light&perline=14" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cgo%2Cnodejs%2Cpostgres%2Cprisma%2Csupabase%2Cfirebase%2Credis%2Cdocker%2Cvercel%2Cgit&theme=dark&perline=14" />
+  <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Cts%2Cgo%2Cnodejs%2Cpostgres%2Cprisma%2Csupabase%2Cfirebase%2Credis%2Cdocker%2Cvercel%2Cgit&theme=light&perline=14" height="36" alt="Tools: Next.js, React, TypeScript, Go, Node.js, PostgreSQL, Prisma, Supabase, Firebase, Redis, Docker, Vercel, Git" />
 </picture>
 
 <sub>Only tools that have shipped in at least one system above.</sub>
