@@ -67,7 +67,7 @@ ai_actions     : propose → approve    # humans hold the button
 <!-- BUILD-LOG:START -->
 ```text
 2026-12-16  finright          7 pushes
-2026-12-16  portfolio-        2 pushes
+2026-12-16  portfolio-        1 push
 2026-12-06  devtrack          2 pushes
 2026-11-30  sprout            4 pushes
 ```
