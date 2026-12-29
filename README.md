@@ -70,7 +70,7 @@ ai_actions     : propose → approve    # humans hold the button
 2026-12-25  paisa-nagar       9 pushes
 2026-12-16  finright          7 pushes
 2026-12-06  devtrack          2 pushes
-2026-11-30  sprout            3 pushes
+2026-11-30  sprout            2 pushes
 ```
 <!-- BUILD-LOG:END -->
 
